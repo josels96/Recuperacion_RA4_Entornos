@@ -6,8 +6,10 @@ package entornos3t2;
 
 /**
  * Clase principal, sólo sirve para crear objetos y probar
- *
- * @author PACO
+ * 
+ * @author Jose Luis López Soto
+ * @version 1.0
+ * @see <a href="https://github.com/PacoIESJM/ExamDistancia.git">Repositorio de Paco</a>
  */
 public class Entornos3T2 {
 
