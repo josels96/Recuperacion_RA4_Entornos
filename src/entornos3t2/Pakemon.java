@@ -6,7 +6,8 @@ package entornos3t2;
 
 /**
  *
- * @author PACO
+ * @author Jose Luis López Soto
+ * Este es el primer comentario que hay que hacer en el examen
  */
 public class Pakemon {
 
